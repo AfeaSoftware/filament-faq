@@ -2,7 +2,7 @@
     "name": "afea/filament-faq",
     "description": "FAQ module for the Afea Filament CMS package ecosystem: categorized FAQs with polymorphic attachment to any content model.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "keywords": [
         "afea",
         "laravel",
